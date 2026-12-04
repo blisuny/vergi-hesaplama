@@ -1,8 +1,9 @@
 import streamlit as st
 
-st.title("Semt Bizim Ama Ev Kira")
+st.title("Buse ins zengin olur,amin")
+st.subheader("Dualariniz icin cok tesekkurler <3")
 
-st.snow()
+st.heart()
 
 brut=st.number_input("Brüt Gelirinizi Giriniz")
 is_ucret=st.checkbox("Ücret Geliri Mi")
