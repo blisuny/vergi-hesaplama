@@ -3,7 +3,7 @@ import streamlit as st
 st.title("Buse ins zengin olur,amin")
 st.subheader("Dualariniz icin cok tesekkurler <3")
 
-st.heart()
+st.snow()
 
 brut=st.number_input("Brüt Gelirinizi Giriniz")
 is_ucret=st.checkbox("Ücret Geliri Mi")
