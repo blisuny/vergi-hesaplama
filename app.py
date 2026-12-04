@@ -5,8 +5,8 @@ st.subheader("Dualariniz icin cok tesekkurler <3")
 
 st.snow()
 
-brut=st.number_input("Brüt Gelirinizi Giriniz")
-is_ucret=st.checkbox("Ücret Geliri Mi")
+brut=st.number_input("Brüt gelirinizi giriniz")
+is_ucret=st.checkbox("Ücret geliri mi?")
 
 v190=190000*0.15
 v400=210000*0.20
